@@ -6,12 +6,12 @@
 
 *Construyendo soluciones que conectan tecnología con impacto real.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](www.linkedin.com/in/britney-tatiana-torres-ochoa-b22310273)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://portafoliotatis.netlify.app/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnIAPpNtu8feJleMB0v1t3-JhvGaPH9oTtVd51sY0ojNYS2FZYA1OizkW3k44_aem_O9bXtx5xfvnAAc_6Pz32dg#blog)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](tatistorres2710@gmail.com
-)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/britney-tatiana-torres-ochoa-b22310273)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://portafoliotatis.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:tatistorres2710@gmail.com)
+ 
 </div>
+
 
 ---
 
