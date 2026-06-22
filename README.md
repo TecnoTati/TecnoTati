@@ -4,67 +4,47 @@
 
 Actualmente me encuentro fortaleciendo mis conocimientos en desarrollo web Full Stack, análisis de datos, inteligencia artificial y bases de datos, participando en proyectos académicos y profesionales que me permiten desarrollar habilidades técnicas y de resolución de problemas.
 
-🚀 Sobre mí
-💻 Estudiante de Ingeniería de Software (2023 - 2027).
-🌐 Desarrollo de aplicaciones y sitios web.
-📊 Interés en análisis y gestión de datos.
-🤖 Formación complementaria en Inteligencia Artificial aplicada a organizaciones.
-🔒 Conocimientos en fundamentos de ciberseguridad.
-📚 Aprendizaje continuo y crecimiento profesional.
-🤝 Capacidad de trabajo en equipo y adaptación a nuevos retos.
-🛠️ Tecnologías y Herramientas
-Lenguajes de Programación
-Java
-JavaScript
-SQL
-Desarrollo Web
-HTML5
-CSS3
-React.js
-Firebase
-APIs REST
-Vite
-NPM
-Bases de Datos
-SQL
-Firebase
-Análisis de Datos
-Power BI
-Gestión y análisis de información
-Herramientas
-Git
-GitHub
-Visual Studio Code
-CRM
-💼 Experiencia
-Desarrolladora Web | SECURITY RENT CAR LTDA
+Sobre mí
+- Estudiante de Ingeniería de Software (2023 - 2027).
+- Desarrollo de aplicaciones y sitios web.
+- Interés en análisis y gestión de datos.
+- Formación complementaria en Inteligencia Artificial aplicada a organizaciones.
+- Conocimientos en fundamentos de ciberseguridad.
+- Aprendizaje continuo y crecimiento profesional.
+- Capacidad de trabajo en equipo y adaptación a nuevos retos.
+-  Tecnologías y Herramientas
+## 🛠️ Tecnologías y Herramientas
 
-2025
+### 💻 Lenguajes de Programación
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-Desarrollo de funcionalidades orientadas a la seguridad informática.
-Implementación de validaciones y protección de datos.
-Participación en proyectos enfocados en ciberseguridad y desarrollo web.
-Diseñadora de Páginas Web | Urban Cargo
+### 🌐 Desarrollo Web
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 
-2023
+### 🗄️ Bases de Datos
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-Desarrollo de sitio web para empresa del sector logístico.
-Implementación de interfaces web y funcionalidades.
-Optimización de la experiencia de usuario y estructura del sitio.
-📜 Formación Complementaria
-Diplomado en Inteligencia Artificial para la Excelencia Operativa y Organizacional.
-Introduction to JavaScript – Sololearn.
-Introduction to HTML – Sololearn.
-Formación continua en desarrollo web, análisis de datos e inteligencia artificial.
-🎯 Objetivo Profesional
+### 📊 Análisis de Datos
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-4285F4?style=for-the-badge)
+![CRM](https://img.shields.io/badge/CRM-0A66C2?style=for-the-badge)
 
-Busco oportunidades de prácticas profesionales o posiciones junior donde pueda aplicar mis conocimientos en desarrollo de software, desarrollo web, análisis de datos e inteligencia artificial, contribuyendo con soluciones tecnológicas innovadoras mientras continúo fortaleciendo mis habilidades técnicas y profesionales.
+### 🔧 Herramientas de Desarrollo
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-📫 Conecta conmigo
-LinkedIn: britney-tatiana-torres-ochoa-b22310273
-Ubicación: Colombia 🇨🇴
-Modalidad: Remota | Híbrida
+### 🤖 Inteligencia Artificial y Automatización
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
+![Automation](https://img.shields.io/badge/Automation-00C853?style=for-the-badge)
 
-✨ "La tecnología no solo resuelve problemas; también crea oportunidades para innovar, aprender y transformar el futuro."
-
-Este formato se ve muy bien como README de GitHub y transmite una imagen más profesional para reclutadores de prácticas y cargos junior.
