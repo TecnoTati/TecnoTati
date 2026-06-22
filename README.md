@@ -43,6 +43,86 @@ Sobre mí
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
+## 💼 Experiencia
+
+### 🔒 Desarrolladora Web — [Security Rent Car Ltda](https://securityrentcar.netlify.app/)
+`2025`
+
+- Desarrollo de funcionalidades orientadas a la seguridad informática
+- Implementación de validaciones y protección de datos
+- Participación en proyectos enfocados en ciberseguridad y desarrollo web
+
+---
+
+### 🚛 Diseñadora de Páginas Web — [Urban Cargo](https://urbancargo.com.co/)
+`2023`
+
+- Desarrollo de sitio web para empresa del sector logístico
+- Implementación de interfaces web y funcionalidades
+- Optimización de la experiencia de usuario y estructura del sitio
+
+---
+
+## 📜 Formación Complementaria
+
+| # | Certificación | Institución | Año |
+|---|---------------|-------------|-----|
+| 🤖 | Diplomado en Inteligencia Artificial para la Excelencia Operativa y Organizacional | — | — |
+| 🌐 | [Enterprise Full Stack with Spring Boot 4 & Angular 21](https://devseniorcode.com) | Dev Senior Code | 2026 |
+| 📡 | CCNA: Fundamentos de Conmutación, Enrutamiento y Redes Inalámbricas | Cisco Networking Academy | 2025 |
+| 📜 | Introduction to JavaScript | Sololearn | 2025 |
+| 🏷️ | Introduction to HTML | Sololearn | 2025 |
+| 🎨 | Web Development | Sololearn | 2025 |
+| 🔷 | Principios del Análisis y Diseño Orientado a Objetos – UML | SENA | 2023 |
+| 🌐 | Diseño de Soluciones de Internet de las Cosas (IoT) | SENA | 2023 |
+| ✅ | Calidad del Software en el Proceso de Desarrollo | SENA | 2022 |
+
+---
+
+### 🔍 Detalle de certificaciones destacadas
+
+<details>
+<summary><b>📡 CCNA – Cisco Networking Academy (2025)</b></summary>
+
+Formación en fundamentos de redes con enfoque en:
+- ✔️ Configuración de redes y dispositivos
+- ✔️ Conmutación y enrutamiento
+- ✔️ Redes inalámbricas
+- ✔️ Conectividad y seguridad de infraestructuras
+
+</details>
+
+<details>
+<summary><b>🌐 Enterprise Full Stack – Spring Boot 4 & Angular 21 · Dev Senior Code (2026)</b></summary>
+
+Desarrollo de aplicaciones web empresariales completas:
+- ✔️ Frontend con Angular 21
+- ✔️ Backend con Spring Boot 4
+- ✔️ APIs REST, autenticación y seguridad
+- ✔️ Paneles administrativos y plataformas de gestión
+
+</details>
+
+<details>
+<summary><b>🔷 Análisis y Diseño OO con UML · SENA (2023)</b></summary>
+
+Formación de 40 horas en:
+- ✔️ Análisis de sistemas en POO
+- ✔️ Modelado con diagramas UML
+- ✔️ Diseño estructurado e interpretación de requerimientos
+
+</details>
+
+<details>
+<summary><b>🌐 IoT – Diseño de Soluciones · SENA (2023)</b></summary>
+
+Formación de 48 horas en:
+- ✔️ Diseño de soluciones IoT
+- ✔️ Integración de dispositivos inteligentes
+- ✔️ Automatización de procesos
+
+</details>
+
 ### 🤖 Inteligencia Artificial y Automatización
 ![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
