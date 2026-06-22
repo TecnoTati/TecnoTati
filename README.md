@@ -43,9 +43,14 @@ Sobre mí
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-## 💼 Experiencia
+### 🤖 Inteligencia Artificial y Automatización
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
+![Automation](https://img.shields.io/badge/Automation-00C853?style=for-the-badge)
 
-### 🔒 Desarrolladora Web — [Security Rent Car Ltda](https://securityrentcar.netlify.app/)
+## Experiencia
+
+###  Desarrolladora Web — [Security Rent Car Ltda](https://securityrentcar.netlify.app/)
 `2025`
 
 - Desarrollo de funcionalidades orientadas a la seguridad informática
@@ -54,7 +59,7 @@ Sobre mí
 
 ---
 
-### 🚛 Diseñadora de Páginas Web — [Urban Cargo](https://urbancargo.com.co/)
+###  Diseñadora de Páginas Web — [Urban Cargo](https://urbancargo.com.co/)
 `2023`
 
 - Desarrollo de sitio web para empresa del sector logístico
@@ -63,11 +68,11 @@ Sobre mí
 
 ---
 
-## 📜 Formación Complementaria
+##  Formación Complementaria
 
 | # | Certificación | Institución | Año |
 |---|---------------|-------------|-----|
-| 🤖 | Diplomado en Inteligencia Artificial para la Excelencia Operativa y Organizacional | — | — |
+| 🤖 | Diplomado en Inteligencia Artificial para la Excelencia Operativa y Organizacional | Universidad Manuela Beltran| 2026 |
 | 🌐 | [Enterprise Full Stack with Spring Boot 4 & Angular 21](https://devseniorcode.com) | Dev Senior Code | 2026 |
 | 📡 | CCNA: Fundamentos de Conmutación, Enrutamiento y Redes Inalámbricas | Cisco Networking Academy | 2025 |
 | 📜 | Introduction to JavaScript | Sololearn | 2025 |
@@ -79,10 +84,10 @@ Sobre mí
 
 ---
 
-### 🔍 Detalle de certificaciones destacadas
+###  Detalle de certificaciones destacadas
 
 <details>
-<summary><b>📡 CCNA – Cisco Networking Academy (2025)</b></summary>
+<summary><b> CCNA – Cisco Networking Academy (2025)</b></summary>
 
 Formación en fundamentos de redes con enfoque en:
 - ✔️ Configuración de redes y dispositivos
@@ -93,7 +98,7 @@ Formación en fundamentos de redes con enfoque en:
 </details>
 
 <details>
-<summary><b>🌐 Enterprise Full Stack – Spring Boot 4 & Angular 21 · Dev Senior Code (2026)</b></summary>
+<summary><b> Enterprise Full Stack – Spring Boot 4 & Angular 21 · Dev Senior Code (2026)</b></summary>
 
 Desarrollo de aplicaciones web empresariales completas:
 - ✔️ Frontend con Angular 21
@@ -104,7 +109,7 @@ Desarrollo de aplicaciones web empresariales completas:
 </details>
 
 <details>
-<summary><b>🔷 Análisis y Diseño OO con UML · SENA (2023)</b></summary>
+<summary><b> Análisis y Diseño OO con UML · SENA (2023)</b></summary>
 
 Formación de 40 horas en:
 - ✔️ Análisis de sistemas en POO
@@ -114,7 +119,7 @@ Formación de 40 horas en:
 </details>
 
 <details>
-<summary><b>🌐 IoT – Diseño de Soluciones · SENA (2023)</b></summary>
+<summary><b> IoT – Diseño de Soluciones · SENA (2023)</b></summary>
 
 Formación de 48 horas en:
 - ✔️ Diseño de soluciones IoT
@@ -122,9 +127,4 @@ Formación de 48 horas en:
 - ✔️ Automatización de procesos
 
 </details>
-
-### 🤖 Inteligencia Artificial y Automatización
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
-![Automation](https://img.shields.io/badge/Automation-00C853?style=for-the-badge)
 
